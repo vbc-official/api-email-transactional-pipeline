@@ -1,0 +1,17 @@
+{
+  "name": "api-email-transactional-pipeline",
+  "displayName": "Transactional Email Pipelines, Templates, and Bounce Handling (Hệ thống Gửi Email Giao dịch, Template và Xử lý Bounce)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/api-email-transactional-pipeline",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Transactional Email Pipelines, Templates, and Bounce Handling | Hệ thống Gửi Email Giao dịch, Template và Xử lý Bounce - Xây dựng luồng email giao dịch ổn định với hàng đợi gửi",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply api-email-transactional-pipeline (Hệ thống Gửi Email Giao dịch, Template và Xử lý Bounce) to my current task",
+    "Validate inputs and checklist for api-email-transactional-pipeline"
+  ]
+}
